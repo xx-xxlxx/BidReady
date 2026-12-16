@@ -1,6 +1,6 @@
 # BidReady · 投标准备工作台
 
-**[打开在线演示](https://bidready-view-7c26.bracedhen18.chatgpt.site)**
+**[打开在线演示](https://xx-xxlxx.github.io/BidReady/)**
 
 点击「进入演示工作台」，以项目负责人的身份体验海港交通集团公司债承销项目的投标准备流程。
 
